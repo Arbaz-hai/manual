@@ -123,8 +123,17 @@ Without loading the correct mapping, your controller does not work with Mixxx.
 #. Click :guilabel:`Apply` and Mixxx can now be controlled by your controller(s).
 #. Repeat step 4-7 for any of the controllers you want to use
 
-.. hint:: If you do not find a connected device in the list, make sure to
-          install any necessary drivers for that device.
+If you cannot find your controller, check which list is missing an entry:
+
+* **Device missing from the sidebar**: Mixxx must be able to access the
+  hardware before you can select it. Check the USB connection, install any
+  drivers required by the manufacturer and restart Mixxx with the device
+  connected. On Linux, check that your user has permission to access the
+  device. Some HID controllers need a device-specific udev rule.
+* **Device listed but mapping missing**: The :guilabel:`Load Mapping` menu
+  lists instructions for interpreting the device's controls. Installing
+  mapping files adds a choice here. It cannot make a missing device appear
+  in the sidebar. See :ref:`install-controller-mapping`.
 
 Supported controllers
 ---------------------
@@ -159,6 +168,8 @@ Device support varies for each supported :term:`OS
 
 .. _Bug Tracker: https://github.com/mixxxdj/mixxx/issues
 .. _Controller mapping forum: https://mixxx.discourse.group/c/controller-mappings/10
+
+.. _install-controller-mapping:
 
 Installing a mapping from the forum
 -----------------------------------
