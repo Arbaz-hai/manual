@@ -26,6 +26,10 @@ tracks you want to play and load them into a :ref:`deck <interface-decks>` or
 imports your music library automatically when it is run for the first time, see
 :ref:`configuration-import` for more information.
 
+To browse tracks with the keyboard, see the
+:ref:`library shortcuts <keyboard-library>`. The table includes shortcuts for
+selecting tracks, loading a deck and opening track properties.
+
 If you want to backup (or delete) your library refer to :ref:`appendix-settings-files` and look for ``mixxxdb.sqlite``.
 
 The sidebar on the left contains different collections of music. The track list
