@@ -26,6 +26,26 @@ first minute of the track.
 
    Mixxx preferences - Key settings
 
+Choosing a key detector
+^^^^^^^^^^^^^^^^^^^^^^^
+
+The :guilabel:`Queen Mary Key Detector` is available in Mixxx. Some builds
+also include :guilabel:`KeyFinder`. Both estimate a single key for a track.
+They can disagree, especially if the music changes key.
+
+To choose a detector, analyze a few tracks whose keys you know. Include
+tracks with long intros and disable :guilabel:`Enable Fast Analysis` so
+both detectors hear the whole track. Note the results, switch detectors
+and re-analyze the same tracks. Enable re-analysis when settings change
+so that Mixxx does not reuse the previous results. Listen to transitions
+between the tracks to check which results work better for your music.
+
+If you only want to change how a key is displayed, use :guilabel:`Key
+Notation`. This does not require analyzing the audio again.
+
+Key detection options
+^^^^^^^^^^^^^^^^^^^^^
+
 The table below summarizes the Key detection settings:
 
 +---------------------------------------+--------------------------------------+
