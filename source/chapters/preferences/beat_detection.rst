@@ -9,12 +9,20 @@ Beat Detection
    T.Rafreider <trafreider@mixxx.org>
    S.Brandt <s.brandt@mixxx.org>
 
-..
-  .. TODO:: Update this section to explain the differences between the beatgrid
-            and beatmap options.
+For tracks recorded at a steady tempo, leave :guilabel:`Assume constant
+tempo` enabled. Mixxx creates a **beat grid** with evenly spaced markers.
+Correcting the BPM changes the spacing across the whole track.
 
-Mixxx uses an ultra-precise BPM and beat detector. Manual adjustments
-are redundant in many cases because Mixxx knows where the beats are.
+For a live performance that speeds up or slows down, disable this option
+and re-analyze the track. Fast Analysis is unavailable in this mode.
+Mixxx can then create a **beat map** with
+variable spacing. Check the markers against the waveform near the start,
+middle and end. A single BPM correction cannot fix a misplaced beat
+without affecting the rest of the track.
+
+Listen to a short beat loop and try syncing another deck before performing.
+An unevenly detected beat can make a loop sound too short or too long and
+cause the decks to drift out of sync.
 
 BPM and beat detection is a complex operation. Depending on your computer and
 the track's bitrate and duration this may take some time. By default Mixxx
