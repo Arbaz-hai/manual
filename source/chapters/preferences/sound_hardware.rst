@@ -160,10 +160,25 @@ CoreAudio is the only Sound API on macOS.
 Other Sound Hardware options
 ----------------------------
 * **Multi-Soundcard Synchronization**: Mixxx is able to use two or more
-  :term:`audio interface <audio interface>` at a time, each with its own clock. When multiple
-  audio interfaces are in use, the Mixxx engine is driven by the main output
-  audio interface. Here you can select the synchronization used for the other
-  audio interfaces to avoid buffer overflows or underflows.
+  :term:`audio interfaces <audio interface>` at a time, each with its own clock.
+  This setting controls how Mixxx synchronizes
+  the other interfaces with the timing reference to avoid buffer overflows
+  or underflows.
+
+* **Engine Clock**: Select which clock sets the pace at which Mixxx
+  processes audio. Two clocks can drift apart even when set to the same
+  sample rate.
+
+  * **Soundcard Clock**: Use this for local playback. With a Main output
+    configured, Mixxx follows that audio interface. During a broadcast,
+    timing corrections are made on the streaming side.
+  * **Network Clock**: Use this to prioritize the timing of a broadcast.
+    Mixxx follows the network device's clock and compensates for drift
+    on the local audio outputs. This can involve skipping or repeating
+    samples.
+
+  When using JACK, the audio server controls the timing and the Engine
+  Clock selector is disabled.
 
 * **Keylock/Pitch-Bending Engine**: This allows you to select the engine used
   for independent tempo and pitch changes (e.g. :term:`key lock`). Use
