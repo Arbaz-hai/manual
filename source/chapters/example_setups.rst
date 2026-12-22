@@ -224,6 +224,41 @@ USB audio interface as depicted in the diagram below:
 
    PageBreak
 
+.. _setup-external-mixer:
+
+Laptop and External Hardware Mixer
+==================================
+
+To mix two decks on a hardware mixer, use an audio interface with two
+independent stereo output pairs. If your mixer has a built-in USB audio
+interface, select it in Mixxx and set the mixer channels to their USB inputs.
+
+.. digraph:: external_mixer
+   :caption: Routing two decks to separate mixer channels
+   :alt: Deck 1 feeds mixer channel 1 and Deck 2 feeds channel 2. The mixer sends the main mix to speakers and the cue mix to headphones.
+
+   rankdir=LR;
+   node [shape=box];
+   "Deck 1" -> "Mixer channel 1" [label="Outputs 1-2"];
+   "Deck 2" -> "Mixer channel 2" [label="Outputs 3-4"];
+   "Mixer channel 1" -> Mixer;
+   "Mixer channel 2" -> Mixer;
+   Mixer -> Speakers [label="Main"];
+   Mixer -> Headphones [label="Cue"];
+
+#. For a separate interface, connect outputs 1 and 2 to the first stereo
+   line input on the mixer and outputs 3 and 4 to the second. Select
+   :guilabel:`Line` on both channels.
+#. In :menuselection:`Preferences --> Sound Hardware --> Output`, assign
+   :guilabel:`Deck 1` to :guilabel:`Channels 1-2` and :guilabel:`Deck 2` to
+   :guilabel:`Channels 3-4` on the same interface. Leave :guilabel:`Main`
+   and :guilabel:`Headphones` unassigned and click :guilabel:`Apply`.
+#. Center the crossfader and EQ knobs in Mixxx and raise both deck volume
+   faders. These controls affect the signals sent to the mixer.
+#. Connect headphones and speakers to the mixer. Start with its channel
+   faders down. Play one deck at a time and use the mixer's cue buttons
+   to check that each deck reaches the intended channel.
+
 .. _setup-vinyl-control:
 
 Laptop, External Hardware Mixer and Vinyl Control
