@@ -944,11 +944,13 @@ view, then right-click on a session's name/date to access the different features
   current session.)
 * **Lock**: Protect a previous session against accidental merge or deletion. An
   |ic_lib_locked| icon indicates a locked session.
-* **Create new history playlist**: Split off the current history session and
-  add a new session without having to restart Mixxx. The current history must
-  contain at least one track for this option to be available.
-* **Join with previous**: Append the selected history session to the end of the
-  previous one.
+* **Mark all tracks played**: Mark the tracks from a previous session as
+  played. This can help you avoid repeating tracks when you resume a set.
+* **Finish current and start new**: End the current session and start another
+  without restarting Mixxx. This action appears only on the current session
+  and becomes available after it contains at least one track.
+* **Join with previous (below)**: Append the selected session to the end of
+  the one below it. This action is unavailable for the oldest session.
 * **Export playlist**: Export a session in various file formats. This allows you
   to use the data in other applications.
 
