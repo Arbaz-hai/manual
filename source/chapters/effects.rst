@@ -148,6 +148,25 @@ switched to Dry/Wet mode with the same effects in the same order, the bass
 frequencies will be taken out of the echoed signal, but they will also be
 removed from the unechoed signal.
 
+Metronome
+=========
+
+To hear where Mixxx places the beats, load a track with a beat grid, assign
+its deck to an :ref:`effect unit <effects-effect-unit>` and enable the
+:guilabel:`Metronome` effect. Expand the unit to reveal its controls.
+
+* With the effect's :guilabel:`Sync` enabled, play the track. The clicks
+  follow the deck's beats, including changes made with the rate slider.
+  Try a four-beat loop to check the same passage repeatedly.
+* For a steady practice tempo, turn off the effect's :guilabel:`Sync` and
+  adjust :guilabel:`BPM` between 40 and 208. To control the tempo with
+  the metaknob, first link it to the BPM parameter.
+
+Start with the unit's mix knob fully dry and turn it toward wet to bring
+in the clicks. In post-fader mode, lowering the deck volume can silence
+the music while leaving the clicks audible. Turn off the effect to stop
+them. The :ref:`mix knob <effects-mix-mode>` affects the entire unit.
+
 .. _effects-in-headphones:
 
 Effects In Headphones
