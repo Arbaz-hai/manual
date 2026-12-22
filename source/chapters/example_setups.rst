@@ -144,6 +144,14 @@ Laptop and External USB Audio Interface
 
 **Using two audio interfaces (built-in + external)**
 
+.. note:: The two interfaces have independent clocks. Keeping them in sync
+          can add enough delay that the same beat reaches your headphones
+          and speakers at different times. Before a set, cue a playing deck
+          and compare the headphone signal with the main output. If you hear
+          a persistent offset, check :guilabel:`Multi-Soundcard Synchronization`
+          in :ref:`preferences-sound-other-options`. Using two stereo pairs
+          on one interface, as described below, avoids this clock difference.
+
 #. Open :menuselection:`Preferences --> Sound Hardware`
 #. Select the :guilabel:`Output` tab
 #. From the :guilabel:`Main` drop-down menu, select the external audio
