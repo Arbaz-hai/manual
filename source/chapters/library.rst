@@ -1031,14 +1031,15 @@ The following data is read:
   * Memory cues
   * Loops
 
-Mixxx currently has one main cue point, one loop, and thirty eight hotcues. As such:
+Mixxx imports Rekordbox cue points and loops as follows:
 
-  *  All Rekordbox hotcues are mapped to Mixxx hotcues as expected, the first chronological Rekordbox memory cue is mapped to the Mixxx main cue.
-  * The first chronological Rekordbox loop is also mapped to the Mixxx loop.
-  * All loops (including the first loop), and all subsequent Rekordbox memory cues are appended as Mixxx hotcues following the previously imported Rekordbox hotcues.
-  * The hotcue and memory cue colors you assigned in Rekordbox are also imported, assisting in distinguishing between them.
-
-Although additional imported Rekordbox loops only appear in Mixxx 2.3 as hotcues, their loop information is stored in the Mixxx library and will become usable in Mixxx 2.4.
+* Rekordbox hotcues keep their button assignments.
+* The first memory cue in the track becomes the Mixxx main cue.
+* Mixxx assigns the remaining memory cues and all memory loops to hotcue
+  buttons after the imported Rekordbox hotcues, in order of position in
+  the track.
+* Imported loops retain both their start and end points. Use the
+  corresponding hotcue button to recall a saved loop.
 
 .. _library-serato:
 
