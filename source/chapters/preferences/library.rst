@@ -43,6 +43,27 @@ You can manually add, relink, and remove Mixxx music directories in
 .. note:: It is recommended to take a backup of your Mixxx configuration files before moving or renaming music directories used in Mixxx.
           For locations in each supported :term:`OS <operating system>` as well as detailed descriptions of all settings files, go to :ref:`appendix-settings-files`.
 
+**Moving music to another drive on Windows**
+
+  Suppose Mixxx watches :file:`C:/Users/Alex/Music` and you want to use
+  :file:`E:/DJ/Music` instead.
+
+  #. Close Mixxx and back up your :ref:`appendix-settings-files`. In File
+     Explorer, copy the Music folder to :file:`E:/DJ`. Keep the original
+     folder until you have checked the copy.
+  #. Check that the subfolders match. For example, a track previously at
+     :file:`C:/Users/Alex/Music/House/Set.opus` should now be at
+     :file:`E:/DJ/Music/House/Set.opus`.
+  #. Open Mixxx and go to :menuselection:`Preferences --> Library`.
+     Select the original directory, click :guilabel:`Relink` and choose
+     :file:`E:/DJ/Music`. Selecting :file:`E:/DJ` would leave an extra
+     directory level between Mixxx and the tracks.
+  #. Check the :guilabel:`Location` column and load a few tracks from
+     your playlists to verify their cue points. If you plan to retire the
+     old copy, move it outside any watched directories before the next
+     library scan. For a removable drive, check that Windows assigns the
+     same drive letter when you reconnect it.
+
 **Remove a music directory**
   Click :guilabel:`Remove`, and Mixxx will no longer watch a directory and
   its subdirectories for new tracks, and asks what would you like to do with the
