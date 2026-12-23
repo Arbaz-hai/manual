@@ -852,6 +852,27 @@ context menu:
   into a folder but also creates another folder with a database that contains
   the metadata to use with Engine DJ.
 
+Exporting to Engine DJ
+----------------------
+
+To prepare a drive for Engine DJ (formerly Engine Prime), use the Engine DJ
+exporter. It copies music files and builds the database that the player uses
+to browse them. This option is available in builds with Engine DJ support.
+
+#. Open :menuselection:`Library --> Export Library to Engine DJ`. Choose
+   :guilabel:`Entire music library` or :guilabel:`Selected crates`. For a
+   single crate, you can also right-click it in the sidebar and select
+   :guilabel:`Export to Engine DJ`.
+#. Click :guilabel:`Browse` next to :guilabel:`Export directory` and select
+   the root of the destination drive. Mixxx creates the music and database
+   folders inside this directory.
+#. For a new database, select a :guilabel:`Database version` supported by
+   your player. If Mixxx finds an existing database, it uses that version
+   and adds tracks to it. Back up the drive first. If Mixxx reports that
+   it cannot load the database, cancel and check the drive before continuing.
+#. Click :guilabel:`Export`. Wait for the export to finish before ejecting
+   the drive. Check a few tracks on the player before your set.
+
 Crates vs. Playlists
 --------------------
 
