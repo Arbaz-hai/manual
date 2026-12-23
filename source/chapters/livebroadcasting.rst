@@ -96,6 +96,32 @@ to the streaming server:
 
    Mixxx preferences - Setting up live broadcasting
 
+Broadcasting to multiple servers
+--------------------------------
+
+To send the same mix to several destinations, configure a source connection
+for each one in :menuselection:`Preferences --> Live Broadcasting`.
+
+#. If you are already streaming, wait until you can interrupt the broadcast.
+   :guilabel:`Disconnect all` stops every stream and unlocks the settings.
+#. Select the first connection and use :guilabel:`Rename selected` to give it
+   a recognizable name, such as the station name. Enter its server and
+   encoding settings.
+#. Click :guilabel:`Create new connection` for each additional destination.
+   Select each row in turn and check its host, port, login and encoding.
+   Two enabled Icecast 2 connections to the same host and port must use
+   different mountpoints.
+#. Enable the connections you want to use. Leave :guilabel:`Turn on Live
+   Broadcasting when applying these settings` unchecked if you want to
+   save the setup without going live.
+#. Start the streams with :menuselection:`Options --> Enable Live Broadcasting`.
+   Check each destination separately. A successful connection to one server
+   does not confirm that the others are receiving audio.
+
+Allow enough upload bandwidth for the sum of the stream bitrates plus
+overhead. For example, two 128 kbps streams need more than 256 kbps of
+available upload bandwidth.
+
 Server Connection
 -----------------
 
