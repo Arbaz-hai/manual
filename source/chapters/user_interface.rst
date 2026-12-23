@@ -23,6 +23,25 @@ This is the LateNight skin, PaleMoon color theme. It is the default skin supplie
 are a variety of other skins included with Mixxx. You should explore them all
 to figure out which one you prefer. This section will focus on LateNight only, though all Mixxx skins provide most of the controls described here.
 
+Mouse and touchscreen shortcuts
+===============================
+
+Try these actions on a loaded deck. The track title and artist are in
+the :ref:`interface-track-info` above the waveform in the LateNight skin.
+
+* **Open the track menu** by right-clicking the title or artist. Double-click
+  the same label to open the track properties directly.
+* **Clone a deck** by dragging the title, artist or cover art onto another
+  deck. The destination loads the same track at the source deck's playback
+  position. Hold :kbd:`Shift` while dropping to load the track without
+  cloning the position. Try this with an idle destination deck first.
+* **Reset a knob or fader** by right-clicking or double-clicking it. On
+  touchscreens that translate a double tap into a double-click, double tap
+  to reset a control without opening a context menu.
+
+See :ref:`control-mouse` for dragging and fine adjustments and
+:ref:`library-loading-tracks` for other ways to load tracks.
+
 .. _interface-skin-settings:
 
 Skin Settings
