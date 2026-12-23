@@ -650,13 +650,20 @@ public.
 The MusicBrainz wizard in Mixxx allows searching the MusicBrainz database and
 applying the results to your tracks.
 
-Click on a **single track** in the library and select :guilabel:`Get Metadata
-from MusicBrainz`. Mixxx fetches track data from the MusicBrainz database and
-displays the search results.
+Right-click a single track in the library and choose
+:menuselection:`Metadata --> Import From MusicBrainz`. Select a result
+matching the release you own. Different releases of the same recording
+may have different covers.
 
-Select the best match from the search results by clicking on it in the list.
+Compare :guilabel:`Current Cover Art` with :guilabel:`Found Cover Art`.
+If the selected release has no artwork, you can still import its tags.
+To keep your own tags, clear :guilabel:`Tags` and select :guilabel:`Cover`
+once the image has loaded. To keep your existing artwork, select
+:guilabel:`Tags` and clear :guilabel:`Cover`. Select both to update both.
 
-  * **Apply**: Apply the selected MusicBrainz metadata to the track.
+  * **Apply**: Save the selected changes. If Mixxx asks to overwrite an
+    existing cover image, check the file name and folder first. Other
+    tracks may use the same image.
   * **Close**: Close the wizard.
   * **Previous/Next**: Load the previous or next track in the current library
     view and perform a MusicBrainz lookup on it as well.
